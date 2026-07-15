@@ -1,3 +1,6 @@
+# LEVITAR - Robots.txt
 User-agent: *
 Allow: /
-Sitemap: https://levitar.studio/sitemap.xml
+Disallow: /assets/
+
+Sitemap: https://levitar.com/sitemap.xml
