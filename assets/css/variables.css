@@ -63,7 +63,7 @@
   --transition-slow: 1200ms cubic-bezier(0.16, 1, 0.3, 1);
 
   --z-header: 100;
-  --z-overlay: 200;
+  --z-overlay: 90;
   --z-modal: 300;
 
   /* ===== Dark mode (default) ===== */
