@@ -1,275 +1,86 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-AR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-<title>Levitar | Marcas y tecnología con criterio</title>
-<meta name="description" content="Diseñamos tu identidad, ordenamos tus redes y construimos las herramientas digitales que tu negocio necesita. Precios a la vista.">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e0f11">
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<script>
-  /* Antes de pintar: tema guardado o el del sistema, y marca que hay JS (sin flash) */
-  (function () {
-    var r = document.documentElement, t = null;
-    try { t = localStorage.getItem("lv-theme"); } catch (e) {}
-    if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-    r.setAttribute("data-theme", t);
-    r.classList.add("js");
-  })();
-</script>
-<link rel="stylesheet" href="css/site.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Levitar Studio | IA, software a medida y marketing</title>
+<meta name="description" content="Empresa digital de IA y tecnología. Se crea software a medida y nos encargamos del marketing y la comunicación.">
+<meta property="og:title" content="Levitar Studio | IA, software a medida y marketing">
+<meta property="og:description" content="Empresa digital de IA y tecnología. Se crea software a medida y nos encargamos del marketing y la comunicación.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('levitar-tema');if(t)document.documentElement.dataset.tema=t}catch(e){}</script>
+<link rel="stylesheet" href="css/estilos.css">
 </head>
-<body>
-<a class="skip" href="#contenido">Saltar al contenido</a>
-
-<header class="site-header" id="top">
-  <div class="wrap nav">
-    <a class="brand" href="#inicio" aria-label="Levitar, inicio">
-      <img src="assets/img/cubo-96.webp" width="96" height="109" alt="">Levitar
-    </a>
-
-    <ul class="nav-links">
-      <li><a href="#servicios">Servicios</a></li>
-      <li><a href="#productos">Productos</a></li>
-      <li><a href="#equipo">Cómo trabajamos</a></li>
-      <li><a href="#plan">Tu plan</a></li>
-    </ul>
-
-    <div class="nav-actions">
-      <button class="icon-btn" id="theme" type="button" aria-label="Cambiar a modo oscuro">
-        <span class="theme-icon" aria-hidden="true">
-          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg>
-          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
-        </span>
-      </button>
-      <a class="btn mint sm quote" href="#contacto">Cotizar</a>
-      <button class="icon-btn menu-btn" type="button" popovertarget="menu" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
-        <span class="bars" aria-hidden="true"><span></span><span></span></span>
-      </button>
-    </div>
+<body class="con-foto">
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="cabecera" data-cabecera>
+  <div class="ancho">
+    <a class="marca" href="index.html" aria-label="Levitar, inicio"><img src="assets/img/cubo.png" alt="" width="26" height="29"><span>Levitar</span></a>
+    <nav id="menu" class="menu" aria-label="Principal"><a href="portafolio.html">Portafolio</a><a href="servicios.html">Servicios</a><a href="nosotros.html">Nosotros</a><a class="boton" href="contacto.html">Contacto</a></nav>
+    <button class="tema" type="button" data-tema-boton aria-label="Cambiar entre modo claro y oscuro"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" class="lleno"/></svg></button>
+    <button class="abrir" type="button" data-menu-boton aria-expanded="false" aria-controls="menu">Menú</button>
   </div>
 </header>
-
-<nav class="menu" id="menu" popover aria-label="Menú principal">
-  <ul>
-    <li><a href="#servicios">Servicios</a></li>
-    <li><a href="#productos">Productos</a></li>
-    <li><a href="#equipo">Cómo trabajamos</a></li>
-    <li><a href="#plan">Tu plan</a></li>
-  </ul>
-  <a class="btn mint" href="#contacto">Cotizar</a>
-</nav>
-
-<main id="inicio">
-  <span id="contenido"></span>
-
-  <!-- HERO -->
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap">
-      <div>
-        <p class="eyebrow" data-enter="fade">Estudio de marca y tecnología</p>
-        <h1 id="hero-title" data-enter style="--rise:18px">Tu marca, bien pensada y bien hecha.</h1>
-        <p class="lead" data-enter style="--d:90ms; --rise:12px">Diseñamos tu identidad, ordenamos tus redes y construimos las herramientas digitales que tu negocio necesita. Cada detalle se revisa antes de llegar a tus manos.</p>
-        <div class="cta" data-enter style="--d:150ms; --rise:8px">
-          <a class="btn mint" href="#contacto">Quiero mi marca</a>
-          <a class="btn ghost" href="#servicios">Ver servicios y precios</a>
-        </div>
-      </div>
-      <div class="stage" aria-hidden="true">
-        <div class="cube-wrap" data-enter="materialize" style="--d:60ms">
-          <img class="cube" src="assets/img/cubo-420.webp" width="420" height="475" alt="" fetchpriority="high">
-        </div>
-        <span class="cube-shadow"></span>
-      </div>
-    </div>
-  </section>
-
-  <div class="band">
-    <ul class="wrap">
-      <li><b>Marca</b>Una identidad que se reconoce</li>
-      <li><b>Redes</b>Contenido con calendario</li>
-      <li><b>Tecnología</b>Herramientas a tu medida</li>
-      <li><b>Cuentas claras</b>Precios a la vista</li>
-    </ul>
+<main id="contenido">
+<section class="portada">
+  <img src="assets/img/fotos/oficina-noche.webp" alt="" width="2000" height="1125" decoding="async" fetchpriority="high">
+  <div class="ancho">
+    <h1 data-palabras>Levitar Studio</h1>
+    <p class="lema">Empresa digital de IA y tecnología.</p>
+    <p>Se crea software a medida y nos encargamos del marketing y la comunicación.</p>
+    <div class="acciones"><a class="boton" href="contacto.html">Contanos tu idea</a><a class="boton claro" href="portafolio.html">Ver portafolio</a></div>
   </div>
+</section>
 
-  <!-- SERVICIOS -->
-  <section id="servicios" aria-labelledby="servicios-title">
-    <div class="wrap">
-      <div class="head" data-reveal>
-        <h2 id="servicios-title" style="--rise:16px">Todo lo que tu marca necesita para empezar bien</h2>
-        <p class="lead" style="--d:80ms">Ves el precio antes de escribirnos. Sin sorpresas.</p>
-      </div>
-      <div class="grid" data-reveal>
-        <article class="card feat" style="--rise:16px">
-          <span class="tag">Pago único</span>
-          <h3>Ecosistema de marca</h3>
-          <p>Tu marca nace o se renueva con todo resuelto, de la identidad a las herramientas.</p>
-          <ul><li>Logo, colores y estilo propio</li><li>Piezas listas para publicar</li><li>Herramientas digitales a tu medida</li></ul>
-          <div class="price tnum">$600 <small>por proyecto</small></div>
-          <a class="btn mint" href="#contacto" data-svc="Ecosistema de marca">Empezar mi marca</a>
-        </article>
-        <article class="card" style="--d:70ms; --rise:12px">
-          <span class="tag">Recurrente</span>
-          <h3>Manejo de redes</h3>
-          <p>Tu marca presente en redes, con una voz y una imagen que se reconocen.</p>
-          <ul><li>Calendario de contenido planificado</li><li>3 publicaciones por semana</li><li>Diseño pensado para cada publicación</li></ul>
-          <div class="price tnum">$250 <small>al mes</small></div>
-          <a class="btn" href="#contacto" data-svc="Manejo de redes">Quiero mis redes</a>
-        </article>
-      </div>
-    </div>
-  </section>
+<section class="ancho presentacion">
+  <p class="grande">En Levitar, la tecnología y la comunicación trabajan juntas: una hace que tu negocio funcione mejor y la otra hace que se note.</p>
+  <a class="enlace" href="nosotros.html">Conocé cómo trabajamos <svg class="flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <div class="pilares">
+    <article><img src="assets/img/fotos/codigo.webp" alt="Computadora portátil con código en pantalla" width="1400" height="933" decoding="async" loading="lazy"><h2>Software a medida</h2><p>Creamos sistemas, webs y automatizaciones con inteligencia artificial según cómo trabaja tu negocio.</p><a class="enlace" href="contacto.html?interes=Software%20a%20medida">Quiero mi software <svg class="flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article>
+    <article><img src="assets/img/fotos/mesa-diseno.webp" alt="Dos personas diseñando con papel y tableta gráfica" width="1600" height="1068" decoding="async" loading="lazy"><h2>Marketing y comunicación</h2><p>Tu marca, bien pensada y bien hecha. Nos ocupamos de la identidad, el contenido y las redes.</p><a class="enlace" href="contacto.html?interes=Manejo%20de%20redes">Quiero ordenar mis redes <svg class="flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article>
+  </div>
+</section>
 
-  <!-- PRODUCTOS -->
-  <section id="productos" class="alt" aria-labelledby="productos-title">
-    <div class="wrap">
-      <div class="head" data-reveal>
-        <h2 id="productos-title" style="--rise:16px">Herramientas que trabajan por tu negocio</h2>
-        <p class="lead" style="--d:80ms">Se activan rápido y se pagan mes a mes, sin inversión inicial.</p>
-      </div>
-      <div class="grid" data-reveal>
-        <article class="card" style="--rise:16px">
-          <span class="tag">Restaurantes y cafés</span>
-          <h3>Menú QR</h3>
-          <p>Tu carta siempre al día, a un escaneo de distancia.</p>
-          <ul><li>Cambia precios y platos al instante</li><li>Sin imprimir cartas nuevas</li><li>Código QR con tu marca</li></ul>
-          <div class="price tnum">$50 <small>al mes</small></div>
-          <a class="btn" href="#contacto" data-svc="Menú QR">Pedir Menú QR</a>
-        </article>
-        <article class="card" style="--d:70ms; --rise:12px">
-          <span class="tag">Librerías y comercios</span>
-          <h3>Syntra</h3>
-          <p>Tu catálogo, tus ventas y tu gestión en un solo lugar, simples de llevar.</p>
-          <ul><li>Control simple de tu catálogo</li><li>Pensado para negocios pequeños</li><li>Se adapta a tu forma de trabajar</li></ul>
-          <div class="price tnum">$50 <small>al mes + $150 de implementación única</small></div>
-          <a class="btn" href="#contacto" data-svc="Syntra">Unirme a Syntra</a>
-        </article>
-      </div>
-    </div>
-  </section>
+<section class="ancho trabajos" id="trabajos">
+  <h2>Lo que hicimos</h2>
+  <div class="dupla">
+    <a class="panel panel-syntra" href="trabajo-syntra.html"><div><h3>Syntra</h3><p>El sistema de gestión y punto de venta que creamos para comercios.</p><span class="enlace">Ver el sistema <svg class="flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div><img src="assets/img/syntra/pos.webp" alt="Punto de venta de Syntra con datos de prueba" width="1600" height="1067" decoding="async" loading="lazy"></a>
+    <a class="panel panel-menu" href="trabajo-angelino-choperia.html"><img src="assets/img/fotos/carta-restaurante.webp" alt="" width="1400" height="2100" decoding="async" loading="lazy"><div><h3>Menú QR</h3><p>Angelino Chopería tiene su carta en el celular de cada mesa.</p><span class="enlace">Ver la carta <svg class="flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div><img src="assets/img/angelino/carta.webp" alt="Carta digital de Angelino Chopería en un celular" width="700" height="1515" decoding="async" loading="lazy"></a>
+  </div>
+  <div class="redes"><div class="redes-texto"><h3>Redes sociales</h3><p>Carruseles, historias y reels con el estilo de cada marca.</p><a class="enlace" href="portafolio.html#redes">Ver trabajos de redes <svg class="flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+</section>
+<div class="tira" tabindex="0" role="region" aria-label="Piezas para redes sociales"><ul><li><a href="trabajo-rosana-eventos.html"><img src="assets/img/rosana-eventos/post-16.webp" alt="" width="900" height="1125" decoding="async" loading="lazy"><span>Rosana Eventos</span></a></li><li><a href="trabajo-fitness-life.html"><img src="assets/img/fitness-life/post-84.webp" alt="" width="900" height="1125" decoding="async" loading="lazy"><span>Fitness Life</span></a></li><li><a href="trabajo-sin-fortuna-club.html"><img src="assets/img/sin-fortuna/post-1.webp" alt="" width="900" height="1125" decoding="async" loading="lazy"><span>Sin Fortuna Club</span></a></li><li><a href="trabajo-levitar-en-redes.html"><img src="assets/img/levitar/post-mensajes-2.webp" alt="" width="900" height="1125" decoding="async" loading="lazy"><span>Levitar en redes</span></a></li><li><a href="trabajo-rosana-eventos.html"><img src="assets/img/rosana-eventos/post-37.webp" alt="" width="900" height="1125" decoding="async" loading="lazy"><span>Rosana Eventos</span></a></li><li><a href="trabajo-fitness-life.html"><img src="assets/img/fitness-life/post-41.webp" alt="" width="900" height="1125" decoding="async" loading="lazy"><span>Fitness Life</span></a></li><li><a href="trabajo-sin-fortuna-club.html"><img src="assets/img/sin-fortuna/post-9.webp" alt="" width="900" height="1125" decoding="async" loading="lazy"><span>Sin Fortuna Club</span></a></li><li><a href="trabajo-levitar-en-redes.html"><img src="assets/img/levitar/post-ia-1.webp" alt="" width="900" height="1125" decoding="async" loading="lazy"><span>Levitar en redes</span></a></li></ul></div>
 
-  <!-- EQUIPO -->
-  <section id="equipo" aria-labelledby="equipo-title">
-    <div class="wrap">
-      <div class="head" data-reveal>
-        <h2 id="equipo-title" style="--rise:16px">Un equipo completo trabajando en una sola marca: la tuya</h2>
-        <p class="lead" style="--d:80ms">Tu proyecto pasa por cada área para que la idea llegue intacta al resultado.</p>
-      </div>
-      <div class="grid" data-reveal>
-        <article class="card dept" style="--c:var(--violet); --rise:16px">
-          <img class="dept-logo" src="assets/img/creativo.png" width="120" height="120" alt="" loading="lazy">
-          <h3>Creativo</h3>
-          <p>Aquí nace la idea: el concepto y la dirección de tu marca.</p>
-        </article>
-        <article class="card dept" style="--c:var(--pink); --d:60ms; --rise:12px">
-          <h3><span class="dot" aria-hidden="true"></span>Diseño y comunicación</h3>
-          <p>Identidad visual, piezas y redes: la cara y la voz de tu marca.</p>
-        </article>
-        <article class="card dept" style="--c:var(--blue); --d:100ms; --rise:10px">
-          <h3><span class="dot" aria-hidden="true"></span>Desarrollo</h3>
-          <p>Web, menú QR, Syntra y automatizaciones: lo que necesitas, funcionando.</p>
-        </article>
-      </div>
-    </div>
-  </section>
+<section class="ancho indice">
+  <h2>Todos los trabajos</h2>
+  <ul><li><a href="trabajo-syntra.html"><strong>Syntra</strong><span>Sistema de ventas, caja y stock para comercios.</span><em>Syntra y sitios web</em><svg class="flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+<li><a href="trabajo-angelino-choperia.html"><strong>Angelino Chopería</strong><span>La carta del local en el celular de cada mesa.</span><em>Menú QR</em><svg class="flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+<li><a href="trabajo-fitness-life.html"><strong>Fitness Life</strong><span>Redes, piezas de marca y tienda online de suplementos.</span><em>Redes sociales y sitios web</em><svg class="flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+<li><a href="trabajo-rosana-eventos.html"><strong>Rosana Eventos</strong><span>Contenido para una marca de ambientación de eventos.</span><em>Redes sociales</em><svg class="flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+<li><a href="trabajo-sweet-trip.html"><strong>Sweet Trip Club</strong><span>Marca, Instagram y menú digital para brownies y chipas.</span><em>Redes sociales y sitios web</em><svg class="flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+<li><a href="trabajo-sin-fortuna-club.html"><strong>Sin Fortuna Club</strong><span>Web institucional y arranque en Instagram.</span><em>Redes sociales y sitios web</em><svg class="flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+<li><a href="trabajo-hijo-del-hombre.html"><strong>El Hijo del Hombre 99</strong><span>Reel con voz propia para una marca espiritual.</span><em>Redes sociales</em><svg class="flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+<li><a href="trabajo-levitar-en-redes.html"><strong>Levitar en redes</strong><span>Nuestra propia cuenta, con el mismo método.</span><em>Redes sociales</em><svg class="flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li></ul>
+</section>
 
-  <!-- PLAN INTERACTIVO -->
-  <section id="plan" class="alt" aria-labelledby="plan-title">
-    <div class="wrap flow">
-      <div data-reveal>
-        <h2 id="plan-title" style="--rise:16px">Primero tu marca, después lo demás a tu ritmo</h2>
-        <p class="lead" style="--d:80ms">Elige lo que necesitas y mira la inversión al instante. Construimos tu marca y, cuando quieras, sumas redes y una herramienta digital.</p>
-      </div>
+<section class="ancho resumen">
+  <div class="resumen-intro"><h2>Servicios</h2><p>Software a medida, marketing y dos herramientas propias.</p><a class="enlace" href="servicios.html">Ver qué incluye cada uno <svg class="flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  <ul><li><a href="servicios.html#software"><h3>Software a medida</h3><p>Sistemas, webs y automatizaciones hechos para tu negocio.</p></a></li><li><a href="servicios.html#marca"><h3>Ecosistema de marca</h3><p>Una marca llave en mano, para la que nace o la que se renueva.</p></a></li><li><a href="servicios.html#redes"><h3>Manejo de redes</h3><p>Tu contenido planificado, diseñado y publicado con un mismo criterio.</p></a></li><li><a href="servicios.html#menu-qr"><h3>Menú QR</h3><p>La carta del local en el celular del cliente.</p></a></li><li><a href="servicios.html#syntra"><h3>Syntra</h3><p>Sistema de ventas, caja y stock para comercios.</p></a></li></ul>
+</section>
 
-      <div data-reveal>
-      <form class="plan" id="planForm" style="--d:60ms; --rise:16px" aria-label="Arma tu plan">
-        <div class="plan-row">
-          <span><span class="name">Ecosistema de marca</span><span class="sub">$600, una sola vez</span></span>
-          <label class="switch" aria-label="Incluir ecosistema de marca"><input type="checkbox" name="marca" checked><span class="track-s"></span><span class="thumb"></span></label>
-        </div>
-        <div class="plan-row">
-          <span><span class="name">Manejo de redes</span><span class="sub">$250 al mes</span></span>
-          <label class="switch" aria-label="Incluir manejo de redes"><input type="checkbox" name="redes" checked><span class="track-s"></span><span class="thumb"></span></label>
-        </div>
-        <div class="plan-row" style="padding-bottom:8px">
-          <span><span class="name">Herramienta digital</span><span class="sub" id="toolSub">Menú QR, $50 al mes</span></span>
-        </div>
-        <fieldset class="seg" id="seg">
-          <legend>Herramienta digital</legend>
-          <span class="pill" aria-hidden="true"></span>
-          <input type="radio" name="tool" id="t0" value="none"><label for="t0">Ninguna</label>
-          <input type="radio" name="tool" id="t1" value="qr" checked><label for="t1">Menú QR</label>
-          <input type="radio" name="tool" id="t2" value="syntra"><label for="t2">Syntra</label>
-        </fieldset>
-        <div class="plan-total" aria-live="polite">
-          <div><span>Pago único</span><output class="tnum" id="once">$600</output></div>
-          <div class="mint"><span>Al mes</span><output class="tnum" id="monthly">$300</output></div>
-        </div>
-        <button class="btn mint" type="submit">Pedir esta propuesta</button>
-      </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROPÓSITO -->
-  <section id="proposito" aria-labelledby="proposito-title">
-    <div class="wrap">
-      <div class="head" data-reveal>
-        <h2 id="proposito-title" style="--rise:16px">Trabajamos para que las personas crezcan</h2>
-        <p class="lead" style="--d:80ms">Cada proyecto es una oportunidad de aprender y mejorar junto a quienes confían en nosotros. Lo que acordamos es lo que entregamos.</p>
-      </div>
-      <div class="grid" data-reveal>
-        <div class="card" style="--rise:14px"><h3>Claridad</h3><p>Te explicamos cada paso con palabras simples.</p></div>
-        <div class="card" style="--d:60ms; --rise:11px"><h3>Palabra</h3><p>Plazos y precios acordados desde el comienzo.</p></div>
-        <div class="card" style="--d:100ms; --rise:9px"><h3>Evolución</h3><p>Nos actualizamos cada día para ofrecerte mejores soluciones.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACTO -->
-  <section id="contacto" class="alt" aria-labelledby="contacto-title">
-    <div class="wrap flow">
-      <div data-reveal>
-        <h2 id="contacto-title" style="--rise:16px">Hablemos de tu marca</h2>
-        <p class="lead" style="--d:80ms">Cuéntanos qué necesitas y te respondemos con una propuesta clara.</p>
-      </div>
-      <div data-reveal>
-      <form class="contact" id="contact" novalidate style="--d:60ms; --rise:16px">
-        <label class="field"><span>Nombre</span>
-          <input name="n" required autocomplete="name" enterkeyhint="next">
-          <small class="err" aria-live="polite"></small>
-        </label>
-        <label class="field"><span>Correo o WhatsApp</span>
-          <input name="c" required autocomplete="email" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next">
-          <small class="err" aria-live="polite"></small>
-        </label>
-        <label class="field"><span>¿Qué te interesa?</span>
-          <select name="s" id="svc"><option>Ecosistema de marca</option><option>Manejo de redes</option><option>Menú QR</option><option>Syntra</option><option>Un plan combinado</option><option>Otra cosa</option></select>
-        </label>
-        <label class="field"><span>Cuéntanos tu proyecto</span>
-          <textarea name="m" id="msg" rows="4" enterkeyhint="send"></textarea>
-        </label>
-        <button class="btn mint submit" type="submit"><span class="label">Enviar consulta</span></button>
-        <p class="ok" id="ok" role="status" hidden>¡Gracias! Se abrió tu correo para enviar la consulta.</p>
-      </form>
-      </div>
-    </div>
-  </section>
+<section class="cierre">
+  <img src="assets/img/fotos/local-noche.webp" alt="" width="1600" height="1067" decoding="async" loading="lazy">
+  <div class="ancho"><h2>¿Qué necesita tu negocio?</h2><p>Contanos en qué estás y te respondemos con una propuesta clara.</p><a class="boton" href="contacto.html">Escribinos</a></div>
+</section>
 </main>
-
-<footer>
-  <div class="wrap">
-    <span class="brand"><img src="assets/img/cubo-96.webp" width="96" height="109" alt="" loading="lazy">Levitar</span>
-    <span>© 2026 Levitar. Marcas y tecnología para prosperar.</span>
+<footer class="pie">
+  <div class="ancho">
+    <div class="pie-marca"><a class="marca" href="index.html" aria-label="Levitar, inicio"><img src="assets/img/cubo.png" alt="" width="26" height="29"><span>Levitar</span></a><p>Trabajamos para que las personas crezcan.</p></div>
+    <nav aria-label="Pie de página"><a href="portafolio.html">Portafolio</a><a href="servicios.html">Servicios</a><a href="nosotros.html">Nosotros</a><a href="contacto.html">Contacto</a></nav>
+    <div class="pie-datos"><a href="mailto:levitarinfo@gmail.com">levitarinfo@gmail.com</a><a href="https://www.instagram.com/levitar.studio/" target="_blank" rel="noopener">@levitar.studio</a><a href="https://wa.me/5493496659604" target="_blank" rel="noopener">WhatsApp</a></div>
   </div>
 </footer>
-
-<script src="js/site.js" defer></script>
+<script src="js/sitio.js" defer></script>
 </body>
 </html>
